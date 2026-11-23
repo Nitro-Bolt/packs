@@ -1,4 +1,4 @@
-const SOURCE = "https://sharkpools-extensions.vercel.app/";
+const SOURCE = "https://sharkpool-sp.github.io/SharkPools-Extensions/";
 const SOURCE_URL = `${SOURCE}Gallery%20Files/Extension-Keys.json`;
 
 const creator = {
